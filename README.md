@@ -1,4 +1,6 @@
-# 内容对标与爆款分析工作台
+# 豌豆内容对标助手
+
+作者：豌豆（潘艺）
 
 > 一套完整的提示词模板 + WorkBuddy Skill，帮你自动分析账号数据、寻找对标账号、拆解爆款内容，并搭建飞书多维表格数据看板。
 
@@ -28,7 +30,7 @@
 
 ### 方式一：在 WorkBuddy 中使用（推荐）
 
-1. 将 `SKILL.md` 和 `references/` 文件夹放入 `~/.workbuddy/skills/content-benchmark-dashboard/`
+1. 将 `SKILL.md` 和 `references/` 文件夹放入 `~/.workbuddy/skills/wandou-content-benchmark/`
 2. 确保飞书连接器已连接（Settings → Connectors → Feishu）
 3. 在 WorkBuddy 对话中说出你的需求，比如"帮我做内容对标分析"
 4. AI 会自动触发此 Skill，按流程执行
@@ -100,7 +102,7 @@
 ## 文件结构
 
 ```
-content-benchmark-dashboard/
+wandou-content-benchmark/
 ├── SKILL.md                          # Skill 定义文件（WorkBuddy 用）
 ├── references/
 │   └── prompt-templates.md           # 完整提示词模板（任意 AI 平台可用）
